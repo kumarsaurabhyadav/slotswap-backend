@@ -176,5 +176,5 @@ Next step → build the frontend (React app) and connect it with these APIs.
 ---
 
 ### 👨‍💻 Author
-**Kumar Saurabh**  
+**Sneha Chauhan**  
 Backend Developer • MERN Stack Learner 🚀  
